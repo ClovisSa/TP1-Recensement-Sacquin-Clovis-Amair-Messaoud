@@ -113,7 +113,7 @@ population_2021=[]
 
 population_2021=[aglo_immediate_2021[i][5] for i in range(len(aglo_immediate_2021))]
 
-print(population_2021)
+#print(population_2021)
 
 total_2021=0
 for i in range(len(population_2021)):
@@ -150,7 +150,7 @@ population_2023=[]
 
 population_2023=[aglo_immediate_2023[i][8] for i in range(len(aglo_immediate_2023))]
 
-print(population_2023)
+#print(population_2023)
 
 total_2023=0
 for i in range(len(population_2023)):
